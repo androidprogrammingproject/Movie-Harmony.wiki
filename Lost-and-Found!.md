@@ -26,6 +26,39 @@ For those who can't find their things, Our application will HELP you find your s
 
 
 <br>
+<br>
+
+
+***
+
+
+###  **`3. How to use`** <br>
+
+~~~
+1. Rigister RFID chip Code to the application 
+2. Attatc RFID chip to your stuff 
+3. Press 'find' button (application) 
+4. Alert sound if the stuff is far from the phone 
+~~~
+
+<br><br>
+***
+
+
+###  **`4. Skill/Technology`** <br>
+~~~
+1. Sign up/Login 
+2. Database system
+   :  user name, id, password, stuff_name, RFID chid id
+3. Interwork whit GPS 
+~~~
+
+
+<br>
+<br>
+
+***
+
 
 
 
