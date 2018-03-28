@@ -14,11 +14,10 @@ For those who can't find their things, Our application will HELP you find your s
 ### **`2. Key Features`** <br>
 <br>
 
-* RFID chip<br><br>
+* RFID chip  <br>
+##### : Attach the RFID chip to stuff that you may lost or often lose.<br><br>
 ![](https://steemitimages.com/200x0//https://d26horl2n8pviu.cloudfront.net/link_data_pictures/images/000/084/188/shared_link/24643099_xxl.jpg?)
 
-
-##### Attach the RFID chip to stuff that you may lost or often lose.
 
 <br>
 
@@ -26,7 +25,13 @@ For those who can't find their things, Our application will HELP you find your s
 
 
 <br>
+* Android Studio  <br>
+
+##### : Application development Environment tool<br><br>
 <br>
+* MySQL <br>        
+
+##### : Manage the users' data information<br><br>
 
 
 ***
