@@ -1,4 +1,4 @@
-## Welcome to the Lost-and-Found wiki!
+## Welcome to the Movie-Harmony wiki!
 
 
 ###  **`1. Motivation`** <br>
