@@ -28,7 +28,7 @@ So we are going to find your current production MOVIE TIMETABLE!
 <br>
 
 
-*_ `gps technology`_ <br>        
+* _`gps technology`_ <br>      
 
 ##### : Use gps technology to get our location, and give the nearest movie theater's information. <br><br>
 
