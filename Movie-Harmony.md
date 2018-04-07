@@ -16,8 +16,7 @@ So we are going to find your current production MOVIE TIMETABLE!
 
 * SEARCH and CLICK  <br>
 ##### : Select the movie you want to see!<br><br>
-![](https://steemitimages.com/200x0//https://d26horl2n8pviu.cloudfront.net/link_data_pictures/images/000/084/188/shared_link/24643099_xxl.jpg?)
-
+!
 
 <br>
 <br>
