@@ -16,24 +16,23 @@ So we are going to find your current production MOVIE TIMETABLE!
 
 * SEARCH and CLICK  <br>
 ##### : Select the movie you want to see!<br><br>
-!
 
 <br>
 <br>
 
 
-* Android Studio  <br>
+* _`Android Studio` _ <br>
 
 ##### : Application development Environment tool<br><br>
 
 <br>
 
 
-* gps technology <br>        
+*_ `gps technology`_ <br>        
 
 ##### : Use gps technology to get our location, and give the nearest movie theater's information. <br><br>
 
-* Firebase  <br>
+* _`Firebase`_  <br>
 
 ##### : Use Firebase as our database <br><br>
 [Firebase](https://www.inflearn.com/course/%ED%8C%8C%EC%9D%B4%EC%96%B4%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EA%B0%95%EC%A2%8C-%EC%9B%B9-%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98/)
