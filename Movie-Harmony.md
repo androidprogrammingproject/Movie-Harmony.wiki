@@ -21,7 +21,7 @@ So we are going to find your current production MOVIE TIMETABLE!
 <br>
 
 
-* _`Android Studio` _ <br>
+* _`Android technology`_ <br>
 
 ##### : Application development Environment tool<br><br>
 
