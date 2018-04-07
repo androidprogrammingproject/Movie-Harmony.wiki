@@ -20,17 +20,13 @@ So we are going to find your current production MOVIE TIMETABLE!
 
 
 <br>
-
-###### [what is RFID and how it works](http://terms.naver.com/entry.nhn?docId=3386819&cid=58369&categoryId=58369)
-
-
 <br>
 
 
 * Android Studio  <br>
 
 ##### : Application development Environment tool<br><br>
-[Android Studio](https://www.g2crowd.com/products/android-studio/details)
+
 <br>
 
 
